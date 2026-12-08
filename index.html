@@ -103,6 +103,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .socials a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);transition:background .2s,transform .2s}
 .socials a:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
 .socials svg{width:18px;height:18px;fill:#fff}
+.socials a.xhs{width:auto;padding:0 12px;font:700 13px/1 "Noto Sans SC",var(--body);color:#fff;text-decoration:none;background:#FF2442;border-color:#FF2442}
+.socials a.xhs:hover{background:#FF4560}
 
 /* terminal card */
 .termwrap{position:relative;min-width:0}
@@ -337,6 +339,7 @@ footer .in{padding-block:22px;display:flex;justify-content:space-between;gap:12p
         <a href="https://github.com/HAIYANG8625Coder" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.050 0 0 .97-.31 3.170 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
         <a href="https://x.com/michaelyang0827" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></a>
         <a href="https://www.youtube.com/@Michael8625_AI" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a>
+        <a class="xhs" href="https://www.rednote.com/user/profile/62e002f3000000001f015995" target="_blank" rel="noopener" aria-label="Xiaohongshu (rednote)">小红书</a>
       </div>
     </div>
     <div class="termwrap">
@@ -523,12 +526,13 @@ footer .in{padding-block:22px;display:flex;justify-content:space-between;gap:12p
 
 <section class="contact"><div class="in">
   <h2><span class="en">Building agents too? Let's compare notes.</span><span class="zh">你也在做 Agent？一起交流吧。</span></h2>
-  <p class="en">Message me on X, comment on a video, or open an issue on any of my repos.</p>
-  <p class="zh">可以在 X 上私信我、在视频下留言，或在任意仓库开 issue。</p>
+  <p class="en">Message me on X or Xiaohongshu, comment on a video, or open an issue on any of my repos.</p>
+  <p class="zh">可以在 X 或小红书上私信我、在视频下留言，或在任意仓库开 issue。</p>
   <div class="cta">
     <a class="btn main" href="https://x.com/michaelyang0827" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.970 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg>@michaelyang0827</a>
     <a class="btn ghost" href="https://github.com/HAIYANG8625Coder" target="_blank" rel="noopener">GitHub</a>
     <a class="btn ghost" href="https://www.youtube.com/@Michael8625_AI" target="_blank" rel="noopener">YouTube</a>
+    <a class="btn ghost" href="https://www.rednote.com/user/profile/62e002f3000000001f015995" target="_blank" rel="noopener">小红书 · rednote</a>
   </div>
 </div></section>
 <footer><div class="in"><span>© 2026 Hai Yang · Singapore</span><span class="en">Made with Claude Code</span><span class="zh">用 Claude Code 制作</span></div></footer>
